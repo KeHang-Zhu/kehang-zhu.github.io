@@ -3,6 +3,9 @@ main:
   - title: "Home"
     url: /
 
+  - title: "Research"
+    url: /#my-research
+
   # Removed Talks and Teaching from navigation
   # - title: "Talks"
   #   url: /talks/    

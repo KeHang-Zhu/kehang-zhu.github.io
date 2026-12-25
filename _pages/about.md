@@ -21,6 +21,7 @@ redirect_from:
     {% if site.author.uri %}<a href="{{ site.author.uri }}" title="Website"><i class="fas fa-link" aria-hidden="true"></i></a>{% endif %}
     {% if site.author.email %}<a href="mailto:{{ site.author.email }}" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>{% endif %}
     <a href="{{ site.baseurl }}/cv/" title="CV"><i class="fas fa-file-alt" aria-hidden="true"></i></a>
+    {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>{% endif %}
     {% if site.author.twitter %}<a href="https://twitter.com/{{ site.author.twitter | remove: '@' }}" title="Twitter"><i class="fab fa-twitter-square" aria-hidden="true"></i></a>{% endif %}
     {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>{% endif %}
     {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}" title="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>{% endif %}
