@@ -1,24 +1,61 @@
 /* ==========================================================================
-   CUSTOM STYLES - Paper Badges
+   CUSTOM STYLES - one accent color, text links, paper buttons
    ========================================================================== */
+
+$accent: #2962ff;
+$ink: #1a1a1a;
+$rule: #dfe2e6;
+
+.page__content {
+  color: #2f3337;
+
+  a {
+    text-decoration-color: rgba($accent, 0.35);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+
+    &:hover { text-decoration-color: $accent; }
+  }
+}
+
+.page__title { color: $ink; letter-spacing: -0.015em; }
+
+/* Menu: darker type, a thin accent line on hover, a plain icon on phones. */
+.greedy-nav {
+  a { color: #4a5056; }
+  a:hover { color: $ink; }
+  .masthead__menu-item--lg {
+    padding-right: 0.25em;
+    @include breakpoint($small) { padding-right: 2em; }
+
+    a { color: $ink; }
+  }
+  .visible-links a:before { height: 2px; background: $accent; }
+  button { background-color: transparent; }
+  .navicon,
+  .navicon:before,
+  .navicon:after { height: 3px; background: $ink; }
+  .close .navicon { background: transparent; }
+}
 
 .paper-btn {
   display: inline-block;
-  padding: 0.3em 0.75em;
-  margin: 0.15em 0.1em;
-  color: #2962ff !important;
-  font-size: 0.82em;
+  padding: 0.22em 0.7em;
+  margin: 0 0.3em 0.4em 0;
+  color: $accent !important;
+  font-size: 0.8em;
   font-weight: 500;
   line-height: 1.4;
   vertical-align: middle;
   text-decoration: none !important;
-  border: 1.5px solid #2962ff;
-  border-radius: 4px;
+  border: 1px solid #cfd6e4;
+  border-radius: 2px;
   background-color: transparent;
   transition: all 0.15s ease;
 
   &:hover {
-    background-color: #2962ff;
+    background-color: $accent;
+    border-color: $accent;
     color: #fff !important;
   }
 }
@@ -30,17 +67,15 @@
 /* Section group.
    Mobile-first: stacked — section title reads as a clear header above its papers.
    Wide screens: two columns — title becomes a light left-side label (Manning style). */
-.pub-group { margin: 0 0 1.8em; }
+.pub-group { margin: 0 0 2.2em; }
 .pub-group:last-child { margin-bottom: 0; }
 
 .pub-group-title {
-  font-size: 1.25em;
-  font-weight: 600;
-  color: #3a3a3a;
-  line-height: 1.3;
-  margin: 0 0 0.7em;
-  padding-bottom: 0.3em;
-  border-bottom: 1px solid #ececec;
+  font-size: 1em;
+  font-weight: 400;
+  color: #5f666d;
+  line-height: 1.35;
+  margin: 0 0 0.9em;
 }
 
 @include breakpoint($large) {
@@ -49,19 +84,13 @@
     grid-template-columns: 220px minmax(0, 1fr);
     column-gap: 2.5em;
     align-items: start;
-    margin-bottom: 2em;
+    margin-bottom: 2.6em;
   }
-  .pub-group-title {
-    font-size: 1.35em;
-    font-weight: 400;
-    margin-bottom: 0;
-    padding-bottom: 0;
-    border-bottom: 0;
-  }
+  .pub-group-title { margin-bottom: 0; padding-right: 1em; }
 }
 
 .pub {
-  margin: 0 0 1.05em;
+  margin: 0 0 1.5em;
 }
 .pub:last-child { margin-bottom: 0; }
 
@@ -72,9 +101,9 @@
   line-height: 1.35;
 
   a {
-    color: #1a1a1a;
+    color: $ink;
     text-decoration: none;
-    &:hover { color: #2962ff; }
+    &:hover { color: $accent; }
   }
 }
 
@@ -94,25 +123,29 @@
   strong { font-weight: 700; color: #1a1a1a; }
 }
 
-.pub-award { margin: 0.3em 0 0.15em; }
+.pub-award { display: inline-block; margin: 0.1em 0.3em 0 0; }
 
-/* Award badge — gold variant of .paper-btn */
+/* Award badge: a pale gold chip, so it reads before the grey-lined buttons */
 .award-btn {
   display: inline-block;
-  padding: 0.3em 0.75em;
-  margin: 0.15em 0.1em;
-  color: #b8860b;
+  padding: 0.22em 0.7em;
+  color: #7d5a00;
   font-size: 0.82em;
   font-weight: 600;
   line-height: 1.4;
   vertical-align: middle;
-  text-decoration: none !important;
-  border: 1.5px solid #c9a02a;
-  border-radius: 4px;
-  background-color: transparent;
+  border-radius: 2px;
+  background-color: #fbf1d3;
 }
 
-.pub-links { margin: 0; line-height: 1.9; }
+.pub-links { margin: 0.4em 0 0; line-height: 1.6; }
+
+.pub-press {
+  margin: 0;
+  color: #5f666d;
+  font-size: 0.86em;
+  line-height: 1.5;
+}
 
 /* Tighter spacing for the About-page intro (match the compact Works rhythm) */
 .page-intro { max-width: 52em; }
@@ -125,8 +158,11 @@
   color: inherit;
   text-decoration: none;
 
-  &:hover { color: #2962ff; }
+  &:hover { color: $accent; }
 }
+
+/* The same straight-edged portrait as on Home */
+.sidebar .author__avatar img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 0; }
 
 /* Sidebar contact links: a centred horizontal row of icons only.
    Location stays as a readable text line above the icons. */
@@ -160,7 +196,7 @@
 
   /* Align the avatar's left edge flush with the page content (the theme insets
      the photo with 5px padding + 1px border, pushing it right of the text). */
-  .sidebar .author__avatar img { padding: 0; }
+  .sidebar .author__avatar img { padding: 0; border: 0; }
 }
 
 /* ==========================================================================
@@ -168,33 +204,130 @@
    ("Working Papers", ...) line up underneath the avatar (same 220px column).
    ========================================================================== */
 
+/* Phones and tablets: portrait left, name and contacts beside it. */
+.home-rail {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  grid-template-rows: auto auto auto 1fr;
+  column-gap: 1.1em;
+  margin-bottom: 1.6em;
+}
 .home-avatar {
+  grid-row: 1 / span 4;
   display: block;
   width: 100%;
-  max-width: 200px;
-  border-radius: 50%;
-  border: 1px solid #e3e3e3;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 30%;
 }
-.home-name { font-weight: 700; font-size: 1.15rem; line-height: 1.25; margin: 0.7em 0 0.05em; }
-.home-bio  { color: #6a6a6a; font-size: 0.95rem; margin: 0; }
-.home-loc  { color: #6b6b6b; font-size: 0.85rem; margin: 0.3em 0 0.55em; }
-.home-loc i { margin-right: 0.15em; }
-.home-contacts { display: flex; flex-wrap: wrap; gap: 0.5em 0.75em; }
-.home-contacts a { color: #454545; font-size: 1.3rem; line-height: 1; text-decoration: none; }
-.home-contacts a:hover { color: #2962ff; }
-.home-main { max-width: 52em; }
-.home-rail { margin-bottom: 1.2em; }
+.home-name { font-weight: 700; font-size: 1.15rem; line-height: 1.25; margin: 0 0 0.1em; color: $ink; }
+.home-bio  { color: #5f666d; font-size: 0.88rem; line-height: 1.45; margin: 0; }
+.home-loc  { color: #5f666d; font-size: 0.85rem; margin: 0.3em 0 0.6em; }
+.home-loc i { margin: 0 0.15em 0 -0.2em; }
+.home-contacts { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.5em 0.75em; }
+.home-contacts a { color: #454a50; font-size: 1.25rem; line-height: 1; text-decoration: none; }
+.home-contacts a:hover { color: $accent; }
+
+.home-main { max-width: 50em; }
+.home-main h1 {
+  margin: 0 0 0.55em;
+  color: $ink;
+  font-size: 1.7rem;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.page--full .page__inner-wrap { padding-bottom: 2.5em; }
+
+/* A section: a rule across the page, the heading on the left, the content in
+   the same column as the papers. */
+.page--full .page__content > h2,
+.home-row {
+  margin: 2.6em 0 0;
+  padding: 1.1em 0 0;
+  border-top: 1px solid $rule;
+  border-bottom: 0;
+}
+.page--full .page__content > h2 { margin-bottom: 0.9em; font-size: 1.25em; }
+.home-row > h2 { margin: 0 0 0.8em; padding: 0; border: 0; font-size: 1.25em; }
+.home-row--first { margin-top: 1.4em; }
+.page--full h2 { color: $ink; letter-spacing: -0.01em; }
+
+.honors { list-style: none; margin: 0; padding: 0; }
+.honors li {
+  display: grid;
+  grid-template-columns: 3.6em minmax(0, 1fr);
+  margin: 0 0 0.4em;
+}
+.honors li:last-child { margin-bottom: 0; }
+.honors span { color: #5f666d; font-variant-numeric: tabular-nums; }
+
+/* Posters of the photography site: one large, two small beside or below it. */
+.posters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  margin: 0 0 0.9em;
+
+  a { display: block; overflow: hidden; }
+  a:first-child { grid-column: 1 / -1; }
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+    transition: transform 0.4s ease;
+  }
+  a:hover img { transform: scale(1.03); box-shadow: none; }
+}
+@include breakpoint($small) {
+  .posters { grid-template-columns: 2fr 1fr; }
+  .posters a:first-child { grid-column: 1; grid-row: 1 / span 2; }
+}
+.posters--one { display: block; max-width: 640px; margin: 1.4em 0 0; }
+@media (prefers-reduced-motion: reduce) {
+  .posters a:hover img { transform: none; }
+}
+.home-row__body > p { max-width: 50em; }
+.home-row__body > p:last-child { margin-bottom: 0; }
+
+/* Photographs on More about me */
+.about-photo,
+.about-gallery figure {
+  display: block;
+
+  img { display: block; margin: 0; border-radius: 0; }
+  figcaption {
+    margin: 0.5em 0 0;
+    color: #5f666d;
+    font-family: $sans-serif;
+    font-size: 0.85em;
+  }
+}
+.about-photo { max-width: 640px; margin: 1.4em 0; }
+.about-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1em 4px;
+  margin: 1.4em 0;
+
+  figure { margin: 0; }
+  img { height: 360px; object-fit: cover; }
+}
 
 @include breakpoint($large) {
-  .home-top {
+  .home-top,
+  .home-row {
     display: grid;
     grid-template-columns: 220px minmax(0, 1fr);
     column-gap: 2.5em;
     align-items: start;
-    margin-bottom: 1em;
   }
   .home-top > * { min-width: 0; }
-  .home-rail { margin-bottom: 0; }
+  .home-rail { display: block; margin-bottom: 0; }
+  .home-name { margin-top: 0.8em; }
+  .home-row > h2 { margin-bottom: 0; }
 }
 
 /* ==========================================================================
@@ -214,12 +347,6 @@
     padding-right: 0;
   }
 
-  /* On the full-width About page the avatar floats left: the intro wraps beside
-     it, but the research headings/sections drop below it so the section labels
-     ("Working Papers", ...) line up underneath the avatar. */
-  .page--full .page__content > h2,
-  .page--full .pub-group { clear: left; }
-
   /* Stop the profile sidebar from sticking/sliding on scroll. */
   .sidebar.sticky { position: relative; top: 0; }
 }
@@ -236,7 +363,8 @@ button.paper-btn {
   appearance: none;
 }
 .paper-btn.is-active {
-  background-color: #2962ff;
+  background-color: $accent;
+  border-color: $accent;
   color: #fff !important;
 }
 
@@ -274,8 +402,9 @@ button.paper-btn {
   max-height: 85vh;
   display: flex;
   flex-direction: column;
+  color: #2f3337;
   background: #fff;
-  border-radius: 8px;
+  border-radius: 2px;
   box-shadow: 0 12px 44px rgba(0, 0, 0, 0.3);
 }
 .bib-modal__head {
@@ -300,7 +429,7 @@ button.paper-btn {
   padding: 1em;
   overflow: auto;
   background: #f5f5f5;
-  border-radius: 6px;
+  border-radius: 0;
   font-family: Menlo, Monaco, Consolas, monospace;
   font-size: 0.82em;
   line-height: 1.5;
@@ -311,4 +440,6 @@ button.paper-btn {
   gap: 0.5em;
   justify-content: flex-end;
   padding: 0 1.25em 1.25em;
+
+  .paper-btn { margin: 0; }
 }

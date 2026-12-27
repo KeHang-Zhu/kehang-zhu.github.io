@@ -1,6 +1,7 @@
 ---
 permalink: /
-title: "About"
+title: "Kehang Zhu"
+title_hidden: true
 # excerpt: "About me"
 author_profile: false
 full_width: true
@@ -30,7 +31,7 @@ redirect_from:
 
 <div class="home-main page-intro" markdown="1">
 
-Hello there! I'm Kehang.
+# Hello there! I'm Kehang.
 
 I am a Postdoctoral Fellow at the [Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/).
 
@@ -58,7 +59,8 @@ I pursue this through two lines of work.
       <div class="pub-authors">With Benjamin Manning and John Horton.</div>
       <div class="pub-venue">Reject and Resubmit at the <strong>Quarterly Journal of Economics</strong>.<br>Extended abstract at the <strong>ACM Conference on Economics &amp; Computation (EC '26)</strong>.</div>
       <div class="pub-award"><span class="award-btn">🏆 EC '26 Exemplary Paper Award</span></div>
-      <div class="pub-links"><button type="button" class="paper-btn" data-abstract-toggle="abs-automated">Abstract</button> <a href="https://arxiv.org/abs/2404.11794" class="paper-btn">PDF</a> <a href="/projects/automated-social-science/" class="paper-btn">Project Page</a> <button type="button" class="paper-btn" data-bibtex-toggle="bib-automated" data-bibtex-name="manning2024automated">Bibtex</button> <a href="https://marginalrevolution.com/marginalrevolution/2024/03/its-happening-economic-science-edition.html" class="paper-btn">Press: Marginal Revolution</a> <a href="https://futureofbeinghuman.com/p/can-ai-be-used-to-automate-social" class="paper-btn">Press: The Future of Being Human</a> <a href="https://www.oneusefulthing.org/p/four-singularities-for-research" class="paper-btn">Press: One Useful Thing</a></div>
+      <div class="pub-links"><button type="button" class="paper-btn" data-abstract-toggle="abs-automated">Abstract</button> <a href="https://arxiv.org/abs/2404.11794" class="paper-btn">PDF</a> <a href="/projects/automated-social-science/" class="paper-btn">Project Page</a> <button type="button" class="paper-btn" data-bibtex-toggle="bib-automated" data-bibtex-name="manning2024automated">Bibtex</button></div>
+      <div class="pub-press">Press: <a href="https://marginalrevolution.com/marginalrevolution/2024/03/its-happening-economic-science-edition.html">Marginal Revolution</a>, <a href="https://futureofbeinghuman.com/p/can-ai-be-used-to-automate-social">The Future of Being Human</a>, <a href="https://www.oneusefulthing.org/p/four-singularities-for-research">One Useful Thing</a></div>
       <div class="pub-abstract" id="abs-automated" hidden>We present an approach for automatically generating and testing, in silico, social scientific hypotheses. This automation is made possible by recent advances in large language models (LLM), but the key feature of the approach is the use of structural causal models. Structural causal models provide a language to state hypotheses, a blueprint for constructing LLM-based agents, an experimental design, and a plan for data analysis. The fitted structural causal model becomes an object available for prediction or the planning of follow-on experiments. We demonstrate the approach with several scenarios: a negotiation, a bail hearing, a job interview, and an auction. In each case, causal relationships are both proposed and tested by the system, finding evidence for some and not others. We provide evidence that the insights from these simulations of social interactions are not available to the LLM purely through direct elicitation. When given its proposed structural causal model for each scenario, the LLM is good at predicting the signs of estimated effects, but it cannot reliably predict the magnitudes of those estimates. In the auction experiment, the in silico simulation results closely match the predictions of auction theory, but elicited predictions of the clearing prices from the LLM are inaccurate. However, the LLM's predictions are dramatically improved if the model can condition on the fitted structural causal model. In short, the LLM knows more than it can (immediately) tell.</div>
       <script type="application/x-bibtex" id="bib-automated">
 @techreport{manning2024automated,
@@ -109,7 +111,8 @@ I pursue this through two lines of work.
       <div class="pub-title"><a href="https://arxiv.org/pdf/2509.09071">Strategic Tradeoffs Between Human and AI Agents in Bargaining Games</a></div>
       <div class="pub-authors">With Crystal Qian, Vivian Tsai, James Wexler, Nithum Thain, John Horton, and Benjamin Manning.</div>
       <div class="pub-venue"><strong>ACM Conference on Intelligent User Interfaces (IUI), 2026</strong>.</div>
-      <div class="pub-links"><button type="button" class="paper-btn" data-abstract-toggle="abs-strategic">Abstract</button> <a href="https://arxiv.org/pdf/2509.09071" class="paper-btn">PDF</a> <a href="/projects/strategic-tradeoffs/" class="paper-btn">Project Page</a> <button type="button" class="paper-btn" data-bibtex-toggle="bib-strategic" data-bibtex-name="qian2026strategic">Bibtex</button> <a href="https://www.prolific.com/resources/how-google-deepmind-is-advancing-multi-party-ai-research-with-deliberate-lab" class="paper-btn">Press: Prolific</a></div>
+      <div class="pub-links"><button type="button" class="paper-btn" data-abstract-toggle="abs-strategic">Abstract</button> <a href="https://arxiv.org/pdf/2509.09071" class="paper-btn">PDF</a> <a href="/projects/strategic-tradeoffs/" class="paper-btn">Project Page</a> <button type="button" class="paper-btn" data-bibtex-toggle="bib-strategic" data-bibtex-name="qian2026strategic">Bibtex</button></div>
+      <div class="pub-press">Press: <a href="https://www.prolific.com/resources/how-google-deepmind-is-advancing-multi-party-ai-research-with-deliberate-lab">Prolific</a></div>
       <div class="pub-abstract" id="abs-strategic" hidden>Markets increasingly accommodate large language models (LLMs) as autonomous decision-making agents. As this transition occurs, it becomes critical to evaluate how these agents behave relative to their human and task-specific statistical predecessors. In this work, we present results from an empirical study comparing humans (N=216), multiple frontier LLMs, and customized Bayesian agents in dynamic multi-player bargaining games under identical conditions. Bayesian agents extract the highest surplus with aggressive trade proposals that are frequently rejected. Humans and LLMs achieve comparable aggregate surplus within their groups, but exhibit different trading strategies. LLMs favor conservative, concessionary proposals that are usually accepted by other LLMs, while humans propose trades that are consistent with fairness norms but are more likely to be rejected. These findings highlight that performance parity — a common benchmark in agent evaluation — can mask substantive procedural differences in how LLMs behave in complex multi-agent interactions.</div>
       <script type="application/x-bibtex" id="bib-strategic">
 @inproceedings{qian2026strategic,
@@ -214,15 +217,28 @@ I pursue this through two lines of work.
 
 <!-- Don't hesitate to email me if you are interested in research opportunities or want to collaborate. I constantly mentor undergrad and grad students from Harvard, MIT and other schools. -->
 
-## Selected Honors 
-- Google DeepMind Seed Fund, 2024
-- Introduction to Technical AI Safety Fellowship, 2023
-- Purcell Fellowship (Harvard), 2021
-- Guo Moruo Scholarship (Highest honor for USTC undergrad students), 2020 
-- Yan Jici  Scholarship (Highest honor for Physics department undergrad students), 2020 
+<section class="home-row">
+  <h2 id="selected-honors">Selected Honors</h2>
+  <ul class="honors home-row__body">
+    <li><span>2024</span> Google DeepMind Seed Fund</li>
+    <li><span>2023</span> Introduction to Technical AI Safety Fellowship</li>
+    <li><span>2021</span> Purcell Fellowship (Harvard)</li>
+    <li><span>2020</span> Guo Moruo Scholarship (Highest honor for USTC undergrad students)</li>
+    <li><span>2020</span> Yan Jici Scholarship (Highest honor for Physics department undergrad students)</li>
+  </ul>
+</section>
 
-
----
+<section class="home-row">
+  <h2 id="photography">Photography</h2>
+  <div class="home-row__body">
+    <div class="posters">
+      <a href="https://kehangzhu.pages.dev/baker/"><img src="{{ site.baseurl }}/images/photography/baker.jpg" width="1200" height="630" loading="lazy" alt="Baker: a rope team climbing a glacier, the word Baker standing behind the ridge"></a>
+      <a href="https://kehangzhu.pages.dev/sierra/"><img src="{{ site.baseurl }}/images/photography/sierra.jpg" width="1200" height="630" loading="lazy" alt="Sierra: a granite ridge in front of the word Sierra"></a>
+      <a href="https://kehangzhu.pages.dev/peaks/"><img src="{{ site.baseurl }}/images/photography/peaks.jpg" width="1200" height="630" loading="lazy" alt="Peaks: Mount Rainier in front of the word Peaks"></a>
+    </div>
+    <p>My photographs of mountains, snow, and rock are at <a href="https://kehangzhu.pages.dev/">Kehang Zhu Studio</a>.</p>
+  </div>
+</section>
 
 <!-- Example: editing a markdown file for a talk
 ![Editing a markdown file for a talk](/images/editing-talk.png) -->

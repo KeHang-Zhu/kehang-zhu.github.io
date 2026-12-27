@@ -24,8 +24,14 @@
   var body = document.getElementById('bibModalBody');
   var currentName = 'citation';
 
+  /* The HTML compressor joins the lines of an entry: put each field back on its own line. */
+  function formatBib(text) {
+    return text.replace(/^\s+|\s+$/g, '')
+      .replace(/,\s+(?=[A-Za-z]+\s*=\s*\{)/g, ',\n\x20\x20')
+      .replace(/\s*\}$/, '\n}');
+  }
   function openBib(text, name) {
-    body.textContent = text;
+    body.textContent = formatBib(text);
     currentName = name || 'citation';
     modal.removeAttribute('hidden');
     document.body.style.overflow = 'hidden';
@@ -50,7 +56,7 @@
     if (bibBtn) {
       e.preventDefault();
       var src = document.getElementById(bibBtn.getAttribute('data-bibtex-toggle'));
-      if (src) openBib(src.textContent.replace(/^\s+|\s+$/g, ''), bibBtn.getAttribute('data-bibtex-name'));
+      if (src) openBib(src.textContent, bibBtn.getAttribute('data-bibtex-name'));
       return;
     }
     if (e.target.closest('[data-bib-close]')) { closeBib(); }

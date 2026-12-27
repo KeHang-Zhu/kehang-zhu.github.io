@@ -22,6 +22,9 @@ main:
   - title: "Blog"
     url: /blog/
 
+  - title: "Photography"
+    url: https://kehangzhu.pages.dev/
+
   - title: "More about me"
     url: /more-about-me/
 
