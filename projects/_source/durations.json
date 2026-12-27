@@ -1,0 +1,152 @@
+{
+ "automated-social-science": {
+  "chapters": [
+   {
+    "end": 10.5,
+    "start": 0,
+    "tab": "Hypothesize"
+   },
+   {
+    "end": 24.5,
+    "start": 10.5,
+    "tab": "Simulate"
+   },
+   {
+    "end": 39,
+    "start": 24.5,
+    "tab": "Estimate"
+   },
+   {
+    "end": 51.5,
+    "start": 39,
+    "tab": "Compare"
+   }
+  ],
+  "duration": 51.5
+ },
+ "choose-your-agent": {
+  "chapters": [
+   {
+    "end": 12,
+    "start": 0,
+    "tab": "Modes"
+   },
+   {
+    "end": 18.5,
+    "start": 12,
+    "tab": "Preference"
+   },
+   {
+    "end": 27,
+    "start": 18.5,
+    "tab": "Surplus"
+   },
+   {
+    "end": 38,
+    "start": 27,
+    "tab": "Filter"
+   }
+  ],
+  "duration": 38
+ },
+ "engineering-simplicity": {
+  "chapters": [
+   {
+    "end": 11.5,
+    "start": 0,
+    "tab": "Interfaces"
+   },
+   {
+    "end": 20.5,
+    "start": 11.5,
+    "tab": "Clock"
+   },
+   {
+    "end": 30.5,
+    "start": 20.5,
+    "tab": "Words"
+   },
+   {
+    "end": 41.5,
+    "start": 30.5,
+    "tab": "Explanations"
+   }
+  ],
+  "duration": 41.5
+ },
+ "llm-bidders": {
+  "chapters": [
+   {
+    "end": 8.5,
+    "start": 0,
+    "tab": "Question"
+   },
+   {
+    "end": 24,
+    "start": 8.5,
+    "tab": "Size and direction"
+   },
+   {
+    "end": 32.5,
+    "start": 24,
+    "tab": "Ordering"
+   },
+   {
+    "end": 42,
+    "start": 32.5,
+    "tab": "Application"
+   }
+  ],
+  "duration": 42
+ },
+ "reading-between-the-pixels": {
+  "chapters": [
+   {
+    "end": 9,
+    "start": 0,
+    "tab": "Collect"
+   },
+   {
+    "end": 28,
+    "start": 9,
+    "tab": "Diagnose"
+   },
+   {
+    "end": 36.5,
+    "start": 28,
+    "tab": "Classify"
+   },
+   {
+    "end": 50,
+    "start": 36.5,
+    "tab": "Measure"
+   }
+  ],
+  "duration": 50
+ },
+ "strategic-tradeoffs": {
+  "chapters": [
+   {
+    "end": 10.5,
+    "start": 0,
+    "tab": "Trade"
+   },
+   {
+    "end": 19.5,
+    "start": 10.5,
+    "tab": "Compare"
+   },
+   {
+    "end": 29,
+    "start": 19.5,
+    "tab": "Outcome"
+   },
+   {
+    "end": 39.5,
+    "start": 29,
+    "tab": "Process"
+   }
+  ],
+  "duration": 39.5
+ }
+}

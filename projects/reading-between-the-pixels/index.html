@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading Between the Pixels: Investigating the Barriers to Visualization Literacy</title>
+<meta name="description" content="Why do people misread charts? 490 wrong answers, each with a sketch, trace back to nine barriers. See them in a 50-second video.">
+<link rel="canonical" href="https://kehang-zhu.github.io/projects/reading-between-the-pixels/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kehang Zhu">
+<meta property="og:title" content="Reading Between the Pixels: Investigating the Barriers to Visualization Literacy">
+<meta property="og:description" content="Why do people misread charts? 490 wrong answers, each with a sketch, trace back to nine barriers. See them in a 50-second video.">
+<meta property="og:url" content="https://kehang-zhu.github.io/projects/reading-between-the-pixels/">
+<meta property="og:image" content="https://kehang-zhu.github.io/projects/reading-between-the-pixels/poster.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:video" content="https://kehang-zhu.github.io/projects/reading-between-the-pixels/video.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap">
+<link rel="stylesheet" href="../assets/project.css">
+<script src="../assets/project.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#video">Skip to the video</a>
+<header class="hero wrap">
+<h1>Reading Between the Pixels <span>Investigating the Barriers to Visualization Literacy</span></h1>
+<ul class="authors"><li><a href="https://carolinanobre.com/">Carolina Nobre</a><sup>1</sup></li><li><a href="https://kehang-zhu.github.io/">Kehang Zhu</a><sup>2</sup></li><li>Eric Mörth<sup>2</sup></li><li>Hanspeter Pfister<sup>2</sup></li><li><a href="https://johanna-b.github.io/">Johanna Beyer</a><sup>2</sup></li></ul>
+<p class="affiliations"><span><sup>1</sup>University of Toronto</span><span><sup>2</sup>Harvard University</span></p>
+<p class="venue">ACM Conference on Human Factors in Computing Systems (CHI 2024)</p>
+<nav class="links" aria-label="Paper and resources"><a class="button primary" href="/files/reading-between-pixels.pdf">Read the paper</a><a class="button" href="https://doi.org/10.1145/3613904.3642760">ACM Digital Library</a></nav>
+<p class="intro">120 people answered questions about common charts. When an answer was wrong, they sketched on the chart and explained their reasoning. Their 490 wrong answers trace back to nine barriers.</p>
+</header>
+<main class="wrap">
+<section id="video" aria-labelledby="video-title">
+<h2 id="video-title">From wrong answers to nine barriers</h2>
+<div class="explainer" data-length="50">
+<div class="tabs" role="group" aria-label="Chapters of the video"><button class="tab" type="button" data-start="0" data-name="Collect" aria-current=step>Collect<small>1,774 answers</small><i></i></button><button class="tab" type="button" data-start="9" data-name="Diagnose">Diagnose<small>Two readers’ mistakes</small><i></i></button><button class="tab" type="button" data-start="28" data-name="Classify">Classify<small>Three stages of reading</small><i></i></button><button class="tab" type="button" data-start="36.5" data-name="Measure">Measure<small>Accuracy by chart type</small><i></i></button></div>
+<video src="video.mp4" poster="poster.jpg" width="1920" height="1080" preload="metadata" muted playsinline controls aria-label="Silent 50-second video about the paper; the text below it covers each chapter"></video>
+<div class="captions"><p class=on>Each participant read four chart types. All 490 wrong answers come with a sketch on the chart and a written explanation.</p><p>One reader took histogram bars as cumulative and read a single bar where two had to be added. Another gave a stacked segment’s position on the axis; the answer was its height.</p><p>Readers translate the question, understand the encoding, and decode the value. Misunderstanding the visual encoding was the most common barrier.</p><p>Stacked area charts had the lowest accuracy, 47%. Readers of the histogram answered 86% correctly with labels under the bars and 75% with labels at the bar edges.</p></div>
+<div class="controls"><button class="play" type="button">Play</button><input type="range" min="0" max="50" step="0.05" value="0" aria-label="Position in the video"><button class="full" type="button"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M1.5 5v-3.500h3.500M9 1.500h3.500v3.500M12.500 9v3.500h-3.500M5 12.500h-3.500v-3.500"/></svg>Full screen</button></div>
+</div>
+</section>
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Nine barriers, with examples</h2>
+<div class="stages"><div class="stage" style="--c:var(--orange)"><h3>Translate the question</h3><dl><dt>Misunderstands the task</dt><dd>Takes “range” to mean the price difference between two dates.</dd><dt>Misreads the target or qualifier</dt><dd>Finds the right month in the wrong year.</dd></dl></div><div class="stage" style="--c:var(--purple)"><h3>Understand the encoding</h3><dl><dt>Misunderstands the visual encoding</dt><dd>Takes histogram bars as cumulative.</dd><dt>Misinterprets the axis or colormap</dt><dd>Misplaces a value that falls between two marked intervals.</dd><dt>Confounds chart elements with data</dt><dd>Treats an axis label or gridline as a data value.</dd><dt>Cannot estimate a derived value</dt><dd>Is unsure how to judge an average or a trend by eye.</dd></dl></div><div class="stage" style="--c:var(--green)"><h3>Decode the value</h3><dl><dt>Reads the wrong data element</dt><dd>Reads one bar when the question covers two.</dd><dt>Reads the wrong visual channel</dt><dd>Reads the y-axis of a scatterplot when the question concerns the x-axis.</dd><dt>Reads the wrong value</dt><dd>Finds the right mark and misreads it on the axis, legend, or colormap.</dd></dl></div></div><h3>Accuracy by chart type</h3><figure><div class="scroll"><table class="stack" aria-label="Accuracy by chart type"><thead><tr><th scope="col">Chart</th><th scope="col"><span class="scale"><span>0%</span><span>50%</span><span>100%</span></span></th><th scope="col" class=num>Accuracy</th><th scope="col" class=num>95% interval</th></tr></thead><tbody><tr><th scope="row">Choropleth map</th><td><span class="ci" style="--a:88;--b:99;--m:94;--c:var(--gray)"></span></td><td class=num>94%</td><td class=num>88–99%</td></tr><tr><th scope="row">Line chart</th><td><span class="ci" style="--a:88;--b:95;--m:92;--c:var(--gray)"></span></td><td class=num>92%</td><td class=num>88–95%</td></tr><tr><th scope="row">Pie chart</th><td><span class="ci" style="--a:84;--b:97;--m:90;--c:var(--gray)"></span></td><td class=num>90%</td><td class=num>84–97%</td></tr><tr><th scope="row">Treemap</th><td><span class="ci" style="--a:83;--b:94;--m:89;--c:var(--gray)"></span></td><td class=num>89%</td><td class=num>83–94%</td></tr><tr><th scope="row">Bar chart</th><td><span class="ci" style="--a:79;--b:94;--m:86;--c:var(--gray)"></span></td><td class=num>86%</td><td class=num>79–94%</td></tr><tr><th scope="row">Histogram, labels under the bars</th><td><span class="ci" style="--a:77;--b:94;--m:86;--c:var(--gray)"></span></td><td class=num>86%</td><td class=num>77–94%</td></tr><tr><th scope="row">Scatter plot</th><td><span class="ci" style="--a:74;--b:85;--m:79;--c:var(--gray)"></span></td><td class=num>79%</td><td class=num>74–85%</td></tr><tr><th scope="row">Area chart, second dataset</th><td><span class="ci" style="--a:68;--b:86;--m:77;--c:var(--gray)"></span></td><td class=num>77%</td><td class=num>68–86%</td></tr><tr><th scope="row">Histogram, labels at the bar edges</th><td><span class="ci" style="--a:64;--b:86;--m:75;--c:var(--gray)"></span></td><td class=num>75%</td><td class=num>64–86%</td></tr><tr><th scope="row">100% stacked bar</th><td><span class="ci" style="--a:62;--b:78;--m:70;--c:var(--gray)"></span></td><td class=num>70%</td><td class=num>62–78%</td></tr><tr><th scope="row">Bubble chart</th><td><span class="ci" style="--a:58;--b:72;--m:65;--c:var(--gray)"></span></td><td class=num>65%</td><td class=num>58–72%</td></tr><tr><th scope="row">Stacked bar</th><td><span class="ci" style="--a:45;--b:58;--m:51;--c:var(--orange)"></span></td><td class=num>51%</td><td class=num>45–58%</td></tr><tr><th scope="row">Area chart</th><td><span class="ci" style="--a:40;--b:62;--m:51;--c:var(--orange)"></span></td><td class=num>51%</td><td class=num>40–62%</td></tr><tr><th scope="row">Stacked area</th><td><span class="ci" style="--a:40;--b:54;--m:47;--c:var(--orange)"></span></td><td class=num>47%</td><td class=num>40–54%</td></tr></tbody></table></div><figcaption>Share of questions answered correctly. Each participant answered every question on four randomly assigned chart types.</figcaption></figure>
+</section>
+<details class="cite"><summary>Cite this paper</summary><pre>@inproceedings{nobre2024reading,
+  title     = {Reading Between the Pixels: Investigating the Barriers to Visualization Literacy},
+  author    = {Nobre, Carolina and Zhu, Kehang and M{\&quot;o}rth, Eric and Pfister, Hanspeter and Beyer, Johanna},
+  booktitle = {Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems (CHI &#x27;24)},
+  year      = {2024},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3613904.3642760},
+  url       = {https://doi.org/10.1145/3613904.3642760}
+}</pre><button type="button">Copy BibTeX</button></details>
+</main>
+<footer class="wrap"><span><a href="https://kehang-zhu.github.io/">Kehang Zhu</a></span><span><a href="https://kehang-zhu.github.io/#my-research">More research</a></span></footer>
+</body>
+</html>

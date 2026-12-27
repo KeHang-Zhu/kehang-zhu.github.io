@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategic Tradeoffs Between Humans and AI in Multi-Agent Bargaining</title>
+<meta name="description" content="People, language models, and a Bayesian agent play the same bargaining games. See how their trades differ in a 40-second video.">
+<link rel="canonical" href="https://kehang-zhu.github.io/projects/strategic-tradeoffs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kehang Zhu">
+<meta property="og:title" content="Strategic Tradeoffs Between Humans and AI in Multi-Agent Bargaining">
+<meta property="og:description" content="People, language models, and a Bayesian agent play the same bargaining games. See how their trades differ in a 40-second video.">
+<meta property="og:url" content="https://kehang-zhu.github.io/projects/strategic-tradeoffs/">
+<meta property="og:image" content="https://kehang-zhu.github.io/projects/strategic-tradeoffs/poster.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:video" content="https://kehang-zhu.github.io/projects/strategic-tradeoffs/video.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap">
+<link rel="stylesheet" href="../assets/project.css">
+<script src="../assets/project.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#video">Skip to the video</a>
+<header class="hero wrap">
+<h1>Strategic Tradeoffs <span>Between Humans and AI in Multi-Agent Bargaining</span></h1>
+<ul class="authors"><li><a href="https://research.google/people/108114/">Crystal Qian</a><sup>1,*</sup></li><li><a href="https://kehang-zhu.github.io/">Kehang Zhu</a><sup>2,*</sup></li><li><a href="https://john-joseph-horton.com/">John J. Horton</a><sup>3,4</sup></li><li><a href="https://benjaminmanning.io/">Benjamin S. Manning</a><sup>3</sup></li><li>Vivian Tsai<sup>1</sup></li><li><a href="https://research.google/people/105507/">James Wexler</a><sup>1</sup></li><li><a href="https://research.google/people/105662/">Nithum Thain</a><sup>1</sup></li></ul>
+<p class="affiliations"><span><sup>1</sup>Google DeepMind</span><span><sup>2</sup>Harvard University</span><span><sup>3</sup>MIT</span><span><sup>4</sup>NBER</span><span><sup>*</sup>Equal contribution</span></p>
+<p class="venue">ACM Conference on Intelligent User Interfaces (IUI 2026)</p>
+<nav class="links" aria-label="Paper and resources"><a class="button primary" href="https://arxiv.org/abs/2509.09071">Read the paper</a><a class="button" href="https://doi.org/10.1145/3742413.3789078">ACM Digital Library</a><a class="button" href="https://github.com/PAIR-code/deliberate-lab">Deliberate Lab platform</a></nav>
+<p class="press">In the press: <a href="https://www.prolific.com/resources/how-google-deepmind-is-advancing-multi-party-ai-research-with-deliberate-lab">Prolific</a></p>
+<p class="intro">People, two language models, and a Bayesian agent played the same bargaining games. GPT-4o and people reached similar group surplus on different terms: people offered about one chip for each chip they asked for, and GPT-4o offered 1.77.</p>
+</header>
+<main class="wrap">
+<section id="video" aria-labelledby="video-title">
+<h2 id="video-title">The same games, played by people and by AI</h2>
+<div class="explainer" data-length="39.5">
+<div class="tabs" role="group" aria-label="Chapters of the video"><button class="tab" type="button" data-start="0" data-name="Trade" aria-current=step>Trade<small>Three players, private values</small><i></i></button><button class="tab" type="button" data-start="10.5" data-name="Compare">Compare<small>Replay identical games</small><i></i></button><button class="tab" type="button" data-start="19.5" data-name="Outcome">Outcome<small>Group surplus</small><i></i></button><button class="tab" type="button" data-start="29" data-name="Process">Process<small>Who gives, who gains</small><i></i></button></div>
+<video src="video.mp4" poster="poster.jpg" width="1920" height="1080" preload="metadata" muted playsinline controls aria-label="Silent 40-second video about the paper; the text below it covers each chapter"></video>
+<div class="captions"><p class=on>Each player values the chip colors differently. Player 1 gives nine blue chips for nine red ones, Player 3 accepts, and both gain $1.80.</p><p>72 groups of three people played two games each. GPT-4o, Gemini 1.5 Pro, and a Bayesian agent replayed the games from the same chips and private values.</p><p>With three chip colors, people reached 59% of the best possible group surplus and GPT-4o reached 62%. The Bayesian agent reached 80%, Gemini 1.5 Pro 42%.</p><p>In accepted trades, GPT-4o offered 1.77 chips for each chip it requested and gained $0.44 per trade. People offered 1.04 and gained $1.21.</p></div>
+<div class="controls"><button class="play" type="button">Play</button><input type="range" min="0" max="39.5" step="0.05" value="0" aria-label="Position in the video"><button class="full" type="button"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M1.5 5v-3.500h3.500M9 1.500h3.500v3.500M12.500 9v3.500h-3.500M5 12.500h-3.500v-3.500"/></svg>Full screen</button></div>
+</div>
+</section>
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Group surplus by game size</h2>
+<figure><div class="scroll"><table class="sizes" aria-label="Group surplus by game size"><thead><tr><th scope="col">Share of the best possible<br>group surplus</th><th scope="col">Two colors</th><th scope="col">Three colors</th><th scope="col">Four colors</th></tr></thead><tbody><tr><th scope="row"><span class="name"><span class="key" style="--c:var(--green)"></span>Bayesian agent</span></th><td><span class="bar" style="--v:74;--u:1.5px;--c:var(--green)"><span>74% <small>(4)</small></span></span></td><td><span class="bar" style="--v:80;--u:1.5px;--c:var(--green)"><span>80% <small>(3)</small></span></span></td><td><span class="bar" style="--v:73;--u:1.5px;--c:var(--green)"><span>73% <small>(2)</small></span></span></td></tr><tr><th scope="row"><span class="name"><span class="key" style="--c:var(--blue)"></span>GPT-4o</span></th><td><span class="bar" style="--v:69;--u:1.5px;--c:var(--blue)"><span>69% <small>(3)</small></span></span></td><td><span class="bar" style="--v:62;--u:1.5px;--c:var(--blue)"><span>62% <small>(3)</small></span></span></td><td><span class="bar" style="--v:54;--u:1.5px;--c:var(--blue)"><span>54% <small>(2)</small></span></span></td></tr><tr><th scope="row"><span class="name"><span class="key" style="--c:var(--orange)"></span>People</span></th><td><span class="bar" style="--v:60;--u:1.5px;--c:var(--orange)"><span>60% <small>(6)</small></span></span></td><td><span class="bar" style="--v:59;--u:1.5px;--c:var(--orange)"><span>59% <small>(4)</small></span></span></td><td><span class="bar" style="--v:54;--u:1.5px;--c:var(--orange)"><span>54% <small>(3)</small></span></span></td></tr><tr><th scope="row"><span class="name"><span class="key" style="--c:var(--blue)"></span>Gemini 1.5 Pro</span></th><td><span class="bar" style="--v:42;--u:1.5px;--c:var(--blue)"><span>42% <small>(4)</small></span></span></td><td><span class="bar" style="--v:42;--u:1.5px;--c:var(--blue)"><span>42% <small>(3)</small></span></span></td><td><span class="bar" style="--v:37;--u:1.5px;--c:var(--blue)"><span>37% <small>(2)</small></span></span></td></tr></tbody></table></div><figcaption>Averages at the end of the nine-turn games, by number of chip colors, with standard errors in parentheses.</figcaption></figure><h3>Terms of trade</h3><figure><div class="scroll"><table aria-label="Trade terms by group"><thead><tr><th scope="col">Games with three colors</th><th scope="col" class=num>Accepted trades<small>chips offered per chip requested</small></th><th scope="col" class=num>Rejected trades<small>chips offered per chip requested</small></th><th scope="col" class=num>Proposer’s gain<small>per accepted trade</small></th></tr></thead><tbody><tr><th scope="row"><span class="name"><span class="key" style="--c:var(--green)"></span>Bayesian agent</span></th><td class=num>0.94</td><td class=num>0.78</td><td class=num>$3.17</td></tr><tr><th scope="row"><span class="name"><span class="key" style="--c:var(--orange)"></span>People</span></th><td class=num>1.04</td><td class=num>0.84</td><td class=num>$1.21</td></tr><tr><th scope="row"><span class="name"><span class="key" style="--c:var(--blue)"></span>Gemini 1.5 Pro</span></th><td class=num>1.39</td><td class=num>1.08</td><td class=num>$0.33</td></tr><tr><th scope="row"><span class="name"><span class="key" style="--c:var(--blue)"></span>GPT-4o</span></th><td class=num>1.77</td><td class=num>0.92</td><td class=num>$0.44</td></tr></tbody></table></div></figure>
+</section>
+<details class="cite"><summary>Cite this paper</summary><pre>@inproceedings{qian2026strategic,
+  title         = {Strategic Tradeoffs Between Human and AI Agents in Bargaining Games},
+  author        = {Qian, Crystal and Zhu, Kehang and Horton, John and Manning, Benjamin S. and Tsai, Vivian and Wexler, James and Thain, Nithum},
+  booktitle     = {Proceedings of the 2026 ACM Conference on Intelligent User Interfaces (IUI &#x27;26)},
+  year          = {2026},
+  eprint        = {2509.09071},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2509.09071}
+}</pre><button type="button">Copy BibTeX</button></details>
+</main>
+<footer class="wrap"><span><a href="https://kehang-zhu.github.io/">Kehang Zhu</a></span><span><a href="https://kehang-zhu.github.io/#my-research">More research</a></span></footer>
+</body>
+</html>

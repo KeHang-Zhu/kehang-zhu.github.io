@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automated Social Science: Language Models as Scientist and Subjects</title>
+<meta name="description" content="A language model proposes hypotheses, designs experiments, and runs them on simulated people. See the approach in a 50-second video.">
+<link rel="canonical" href="https://kehang-zhu.github.io/projects/automated-social-science/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kehang Zhu">
+<meta property="og:title" content="Automated Social Science: Language Models as Scientist and Subjects">
+<meta property="og:description" content="A language model proposes hypotheses, designs experiments, and runs them on simulated people. See the approach in a 50-second video.">
+<meta property="og:url" content="https://kehang-zhu.github.io/projects/automated-social-science/">
+<meta property="og:image" content="https://kehang-zhu.github.io/projects/automated-social-science/poster.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:video" content="https://kehang-zhu.github.io/projects/automated-social-science/video.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap">
+<link rel="stylesheet" href="../assets/project.css">
+<script src="../assets/project.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#video">Skip to the video</a>
+<header class="hero wrap">
+<h1>Automated Social Science <span>Language Models as Scientist and Subjects</span></h1>
+<ul class="authors"><li><a href="https://benjaminmanning.io/">Benjamin S. Manning</a><sup>1,*</sup></li><li><a href="https://kehang-zhu.github.io/">Kehang Zhu</a><sup>2,*</sup></li><li><a href="https://john-joseph-horton.com/">John J. Horton</a><sup>1,3</sup></li></ul>
+<p class="affiliations"><span><sup>1</sup>MIT</span><span><sup>2</sup>Harvard University</span><span><sup>3</sup>NBER</span><span><sup>*</sup>Equal contribution</span></p>
+<p class="venue">ACM Conference on Economics &amp; Computation (EC ’26), extended abstract</p><p class="award"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10v5a5 5 0 0 1-10 0V3Z"/><path d="M7 5H4v2a4 4 0 0 0 4 4M17 5h3v2a4 4 0 0 1-4 4M12 13v4M8 21h8M9 17h6"/></svg>EC ’26 Exemplary Paper Award</p>
+<nav class="links" aria-label="Paper and resources"><a class="button primary" href="https://arxiv.org/abs/2404.11794">Read the paper</a><a class="button" href="https://www.nber.org/papers/w32381">NBER working paper</a></nav>
+<p class="press">In the press: <a href="https://marginalrevolution.com/marginalrevolution/2024/03/its-happening-economic-science-edition.html">Marginal Revolution</a>, <a href="https://futureofbeinghuman.com/p/can-ai-be-used-to-automate-social">The Future of Being Human</a>, <a href="https://www.oneusefulthing.org/p/four-singularities-for-research">One Useful Thing</a></p>
+<p class="intro">A language model proposes hypotheses about a social situation, designs the experiment, and runs it on simulated people. Given the causal model fitted to those results, it predicts auction prices with 83% less error than it does on its own.</p>
+</header>
+<main class="wrap">
+<section id="video" aria-labelledby="video-title">
+<h2 id="video-title">From one line of text to an estimated causal model</h2>
+<div class="explainer" data-length="51.5">
+<div class="tabs" role="group" aria-label="Chapters of the video"><button class="tab" type="button" data-start="0" data-name="Hypothesize" aria-current=step>Hypothesize<small>Choose causes and an outcome</small><i></i></button><button class="tab" type="button" data-start="10.5" data-name="Simulate">Simulate<small>Run 405 conversations</small><i></i></button><button class="tab" type="button" data-start="24.5" data-name="Estimate">Estimate<small>Fit the causal model</small><i></i></button><button class="tab" type="button" data-start="39" data-name="Compare">Compare<small>Ask the model directly</small><i></i></button></div>
+<video src="video.mp4" poster="poster.jpg" width="1920" height="1080" preload="metadata" muted playsinline controls aria-label="Silent 52-second video about the paper; the text below it covers each chapter"></video>
+<div class="captions"><p class=on>Given one line, “two people bargaining over a mug,” the system picks an outcome, whether a deal occurs, and three possible causes.</p><p>A buyer agent and a seller agent act out every combination of budget, minimum price, and attachment to the mug. A survey then records whether they agreed on a price.</p><p>Each extra dollar in the buyer’s budget raises the chance of a deal by 3.7 percentage points. The same steps run on a bail hearing, a job interview, and an auction.</p><p>Asked for auction prices directly, the language model has a mean squared error of 8,628. Given the fitted causal model, its error is 1,505, a reduction of 83%.</p></div>
+<div class="controls"><button class="play" type="button">Play</button><input type="range" min="0" max="51.5" step="0.05" value="0" aria-label="Position in the video"><button class="full" type="button"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M1.5 5v-3.500h3.500M9 1.500h3.500v3.500M12.500 9v3.500h-3.500M5 12.500h-3.500v-3.500"/></svg>Full screen</button></div>
+</div>
+</section>
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Estimated effects in four scenarios</h2>
+<figure><div class="scroll"><table aria-label="Estimated effects in four simulated scenarios"><thead><tr><th scope="col">Cause</th><th scope="col" class=num>Effect</th><th scope="col" class=num>Standard error</th></tr></thead><tbody><tr class="group"><th colspan="3" scope="colgroup"><span>Bargaining over a mug<small>chance of a deal, percentage points</small></span></th></tr><tr><th scope="row">Buyer’s budget, per $1</th><td class=num><strong>+3.7</strong></td><td class=num>0.3</td></tr><tr><th scope="row">Seller’s minimum price, per $1</th><td class=num><strong>−3.5</strong></td><td class=num>0.2</td></tr><tr><th scope="row">Seller’s attachment to the mug, per level</th><td class=num><strong>−2.5</strong></td><td class=num>1.2</td></tr><tr class="group"><th colspan="3" scope="colgroup"><span>Bail hearing<small>bail amount</small></span></th></tr><tr><th scope="row">Defendant’s prior convictions, each</th><td class=num><strong>+$521.53</strong></td><td class=num>206.57</td></tr><tr><th scope="row">Cases the judge has already heard that day, each</th><td class=num>−$74.63</td><td class=num>109.26</td></tr><tr><th scope="row">Defendant’s remorse, per level</th><td class=num>−$1,153.06</td><td class=num>603.33</td></tr><tr class="group"><th colspan="3" scope="colgroup"><span>Job interview for a lawyer<small>chance of being hired, percentage points</small></span></th></tr><tr><th scope="row">Applicant passed the bar exam</th><td class=num><strong>+75</strong></td><td class=num>6.8</td></tr><tr><th scope="row">Interviewer’s friendliness, per friendly phrase</th><td class=num>−0.2</td><td class=num>0.5</td></tr><tr><th scope="row">Applicant’s height, per centimeter</th><td class=num>+0.3</td><td class=num>0.3</td></tr><tr class="group"><th colspan="3" scope="colgroup"><span>Art auction with three bidders<small>final price</small></span></th></tr><tr><th scope="row">First bidder’s budget, per $1</th><td class=num><strong>+$0.35</strong></td><td class=num>0.015</td></tr><tr><th scope="row">Second bidder’s budget, per $1</th><td class=num><strong>+$0.29</strong></td><td class=num>0.015</td></tr><tr><th scope="row">Third bidder’s budget, per $1</th><td class=num><strong>+$0.31</strong></td><td class=num>0.015</td></tr></tbody></table></div><figcaption>Effects from a linear structural causal model fitted to the simulated data of each scenario. Bold: p &lt; .05. The system chose the outcome and the causes in the first two scenarios; the authors chose them in the last two.</figcaption></figure><h3>Predicting auction prices</h3><figure><div class="scroll"><table class="stack" aria-label="Error of three predictions of auction prices"><thead><tr><th scope="col">Prediction from</th><th scope="col">Mean squared error</th></tr></thead><tbody><tr><th scope="row">Auction theory</th><td><span class="bar" style="--v:128;--u:0.06px;--c:var(--gray)"><span>128</span></span></td></tr><tr><th scope="row">Language model, given the fitted causal model</th><td><span class="bar" style="--v:1505;--u:0.06px;--c:var(--blue)"><span>1,505</span></span></td></tr><tr><th scope="row">Language model, asked directly</th><td><span class="bar" style="--v:8628;--u:0.06px;--c:var(--orange)"><span>8,628</span></span></td></tr></tbody></table></div><figcaption>Predictions of the final price in the 263 simulated auctions that ran to completion. Each prediction uses a causal model fitted without the auction being predicted.</figcaption></figure>
+</section>
+<details class="cite"><summary>Cite this paper</summary><pre>@techreport{manning2024automated,
+  title       = {Automated Social Science: Language Models as Scientist and Subjects},
+  author      = {Manning, Benjamin S. and Zhu, Kehang and Horton, John J.},
+  institution = {National Bureau of Economic Research},
+  type        = {Working Paper},
+  series      = {Working Paper Series},
+  number      = {32381},
+  year        = {2024},
+  month       = {April},
+  doi         = {10.3386/w32381},
+  url         = {https://www.nber.org/papers/w32381}
+}</pre><button type="button">Copy BibTeX</button></details>
+</main>
+<footer class="wrap"><span><a href="https://kehang-zhu.github.io/">Kehang Zhu</a></span><span><a href="https://kehang-zhu.github.io/#my-research">More research</a></span></footer>
+</body>
+</html>
